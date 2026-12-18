@@ -30,8 +30,8 @@ a{color:inherit}img{display:block;max-width:100%}.wrap{max-width:1240px;margin:0
 <main id="home">
 <style>
 .hero{background:var(--night);color:#eef1f3}
-.car{position:relative;max-width:1240px;margin:0 auto}@media(min-width:1290px){.hero{padding-top:24px}.car{border-radius:10px;overflow:hidden}}
-.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;height:clamp(300px,58vh,620px)}.track::-webkit-scrollbar{display:none}
+.car{position:relative;max-width:960px;margin:0 auto}@media(min-width:1000px){.hero{padding-top:24px}.car{border-radius:10px;overflow:hidden}}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;height:clamp(240px,48vh,500px)}.track::-webkit-scrollbar{display:none}
 .slide{flex:0 0 100%;scroll-snap-align:start;position:relative;background:#000}
 .slide img{width:100%;height:100%;object-fit:cover}.slide.lg img{object-fit:contain;padding:0 0 9%}
 .slide .cap{position:absolute;left:0;right:0;bottom:0;padding:60px clamp(16px,4vw,40px) 44px;background:linear-gradient(transparent,rgba(0,0,0,.75));display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline}
@@ -132,7 +132,7 @@ figure{margin:0}figcaption{font-size:14px;color:var(--mut);margin-top:6px}
 .subm .zoom{aspect-ratio:4/3}.subm .zoom img{width:100%;height:100%;object-fit:cover}.subm.n3 figure:first-child .zoom{aspect-ratio:16/9}.subm video{aspect-ratio:3/4;object-fit:contain}.subm.n1 video{aspect-ratio:16/9}
 @media(max-width:820px){.msub{grid-template-columns:minmax(0,1fr)}.msub.flip .subt{order:0}}
 .glink{display:inline-block;margin-top:12px;color:#ff8a63;font-weight:600}
-.wall.mc{padding-bottom:0}.car.small .track{height:clamp(260px,48vh,520px)}
+.wall.mc{padding-bottom:0}.car.small .track{height:clamp(220px,40vh,420px)}
 .t5{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}@media(max-width:900px){.t5{grid-template-columns:minmax(0,1fr)}}
 .t5 li{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:8px}
 .t5 .rk{font:700 14px "Inter Tight",sans-serif;color:var(--mut)}.t5 b{display:block;font:600 17px/1.25 "Inter Tight",sans-serif}.t5 strong{font:700 32px "Inter Tight",sans-serif;color:var(--acc2);margin-top:auto}
