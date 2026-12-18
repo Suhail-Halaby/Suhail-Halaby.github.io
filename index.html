@@ -206,4 +206,11 @@ $$('[data-doc]').forEach(a=>a.addEventListener('click',async e=>{
 }));
 }
 </script>
+<script>
+window.goatcounter={path:function(p){return location.hash&&location.hash!=='#toggle-goatcounter'&&location.hash!=='#top'?p+location.hash:p}};
+addEventListener('hashchange',function(){var h=location.hash;if(!h||h==='#top'||h==='#toggle-goatcounter'||!window.goatcounter||!window.goatcounter.count)return;window.goatcounter.count({path:location.pathname+h})});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-doc],a.lk.ext,footer a');if(!a||!window.goatcounter||!window.goatcounter.count)return;
+var n=a.dataset.name?'download/'+a.dataset.name:'out/'+(a.hostname||a.href);window.goatcounter.count({path:n,title:a.textContent.trim(),event:true})});
+</script>
+<script data-goatcounter="https://suhail-halaby.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>
